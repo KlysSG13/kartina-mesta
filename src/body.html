@@ -1,0 +1,20 @@
+<header class="topbar">
+  <div class="brand"><span class="logo">БКМ</span><span class="sub">Картина места · МАРСИ</span></div>
+  <nav class="tabs" id="tabs" aria-label="Разделы">
+    <button data-tab="place" class="active">Картина места</button>
+    <button data-tab="research">Исследование</button>
+    <button data-tab="review">Экспертиза</button>
+    <button data-tab="marsi">МАРСИ</button>
+    <button data-tab="method">Метод</button>
+  </nav>
+  <div class="topstats" id="topstats"></div>
+  <div class="topactions">
+    <button class="btn sm" id="btn-export" title="Выгрузить факты, рецензии и обучение системы в JSON">Экспорт JSON</button>
+    <button class="btn sm" id="btn-import" title="Загрузить ранее выгруженную Картину места">Импорт JSON</button>
+    <input type="file" id="file-import" accept=".json,application/json" class="hidden">
+    <button class="btn sm" id="btn-reset" title="Вернуть демо-состояние">Сброс</button>
+  </div>
+</header>
+<main id="view"></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:20px">Для работы «Картины места» нужен включённый JavaScript.</p></noscript>

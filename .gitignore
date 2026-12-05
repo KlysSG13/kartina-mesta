@@ -1,0 +1,8 @@
+# артефакты инструментов
+ui_report.json
+audit_report.json
+*.log
+
+# система и редакторы
+.DS_Store
+node_modules/
